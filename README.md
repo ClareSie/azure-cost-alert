@@ -1,4 +1,4 @@
-# Azure 成本監控
+# azure-cost-alert｜Azure 成本監控
 
 以規格驅動方式設計的 Azure 每日成本告警示範專案。
 
